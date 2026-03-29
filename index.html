@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>手机套餐对比工具</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>手机套餐对比工具</h1>
+        
+        <!-- 用户当前套餐输入区域 -->
+        <section class="input-section">
+            <h2>当前套餐信息</h2>
+            <div class="form-group">
+                <label for="current-name">套餐名称：</label>
+                <input type="text" id="current-name" placeholder="请输入套餐名称" autocomplete="off">
+            </div>
+            <div class="form-group">
+                <label for="current-fee">月费（元）：</label>
+                <input type="number" id="current-fee" placeholder="请输入月费" step="0.01" min="0" inputmode="decimal">
+            </div>
+            <div class="form-group">
+                <label for="current-data">流量（GB）：</label>
+                <input type="number" id="current-data" placeholder="请输入流量" step="0.1" min="0" inputmode="decimal">
+            </div>
+            <div class="form-group">
+                <label for="current-voice">语音（分钟）：</label>
+                <input type="number" id="current-voice" placeholder="请输入语音分钟数" step="1" min="0" inputmode="numeric">
+            </div>
+            <div class="form-group">
+                <label for="current-broadband">宽带（兆）：</label>
+                <input type="number" id="current-broadband" placeholder="请输入宽带兆数" step="1" min="0" inputmode="numeric">
+            </div>
+        </section>
+        
+        <!-- 产品库选择区域 -->
+        <section class="product-section">
+            <h2>选择对比套餐</h2>
+            <div class="product-list" id="product-list">
+                <!-- 产品将通过JavaScript动态生成 -->
+            </div>
+        </section>
+        
+        <!-- 对比结果区域 -->
+        <section class="comparison-section" id="comparison-section">
+            <h2>套餐对比</h2>
+            <div class="comparison-table" id="comparison-table">
+                <!-- 对比表格将通过JavaScript动态生成 -->
+            </div>
+        </section>
+        
+        <!-- 推荐理由输入模块 -->
+        <section class="recommendation-section">
+            <h2>推荐理由</h2>
+            <div class="form-group">
+                <label for="recommendation-reason">自定义推荐理由：</label>
+                <textarea id="recommendation-reason" rows="4" placeholder="请输入推荐理由，多条理由请用分号分隔"></textarea>
+            </div>
+        </section>
+        
+        <!-- 家庭年通信费用对比板块 -->
+        <section class="family-section">
+            <h2>家庭年通信费用对比</h2>
+            <div class="form-group">
+                <label for="family-members">家庭人数：</label>
+                <input type="number" id="family-members" min="1" value="1" placeholder="请输入家庭人数">
+            </div>
+            <div class="family-fees" id="family-fees">
+                <!-- 家庭成员月费输入框将通过JavaScript动态生成 -->
+            </div>
+            <div class="form-group">
+                <label for="compare-years">对比年数：</label>
+                <select id="compare-years">
+                    <option value="1">1年</option>
+                    <option value="2">2年</option>
+                    <option value="3">3年</option>
+                </select>
+            </div>
+            <div class="family-comparison" id="family-comparison">
+                <!-- 家庭年通信费用对比结果将通过JavaScript动态生成 -->
+            </div>
+        </section>
+        
+        <!-- 联系人信息板块 -->
+        <section class="contact-section">
+            <h2>客户经理联系方式</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div><strong>姓名：</strong>张经理</div>
+                    <div><strong>电话：</strong>138-0013-8000</div>
+                    <div><strong>微信：</strong>wechat123456</div>
+                    <div><strong>邮箱：</strong>service@example.com</div>
+                </div>
+                <div class="qrcode">
+                    <div><strong>微信二维码：</strong></div>
+                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=wechat123456" alt="微信二维码">
+                </div>
+            </div>
+            <div class="contact-note">
+                如有任何疑问，随时联系我们的客户经理，为您提供专业的咨询服务
+            </div>
+        </section>
+        
+        <!-- 保存按钮区域 -->
+        <section class="save-section">
+            <button id="save-button" class="save-button">保存对比结果</button>
+        </section>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
